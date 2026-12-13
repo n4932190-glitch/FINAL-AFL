@@ -1,0 +1,6 @@
+{
+  "name": "AutoFrameLite",
+  "description": "Native Android documentary video creator with automatic 16-pattern smart camera zoom, 32 OpenGL ES transitions, timestamp synchronization, live preview, and MediaCodec MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

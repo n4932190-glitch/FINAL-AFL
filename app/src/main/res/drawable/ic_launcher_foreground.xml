@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer cinema frame border with viewfinder corners (inside 66dp safe zone: 21..87) -->
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M27,31 L41,31 L41,35.5 L31.5,35.5 L31.5,45 L27,45 Z" />
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M81,31 L67,31 L67,35.5 L76.5,35.5 L76.5,45 L81,45 Z" />
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M27,77 L41,77 L41,72.5 L31.5,72.5 L31.5,63 L27,63 Z" />
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M81,77 L67,77 L67,72.5 L76.5,72.5 L76.5,63 L81,63 Z" />
+    <!-- Inner rounded cinema slate / lens aperture body -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:fillAlpha="0.20"
+        android:pathData="M35,39 L73,39 L73,69 L35,69 Z" />
+    <!-- Play / Documentary projection triangle inside center lens -->
+    <path
+        android:fillColor="#FFF8FAFC"
+        android:pathData="M48,44.5 L64.5,54 L48,63.5 Z" />
+    <!-- Focus reticle dot -->
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M36.5,40.5 L40.5,40.5 L40.5,44.5 L36.5,44.5 Z" />
+</vector>
